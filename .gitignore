@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+# môi trường ảo
+facenet_env/
+venv/
+
+# dataset (rất nặng)
+Face_Dataset_Cleaned_Pro/
+Original Images/
+
+# weights
+weights/
+*.pth
+face_database.pt
+
+# hệ thống
+.DS_Store
+Thumbs.db
+
+archive.zip
